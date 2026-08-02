@@ -1,0 +1,8 @@
+@startuml
+User *- Apartment
+abstract User
+Apartment *- Rent
+Rent <- Payment
+User <|- Owner
+User <|- Renter
+@enduml
